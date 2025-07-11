@@ -6,7 +6,7 @@ Try these steps first before raising a bug report.
 
 ### 1️⃣ Check if Blaze Map is up to date
 
-Most updates to Blaze Map contain some bug fixes. We might have already released a fix for your problem! If possible, also check if the server is also using the latest version.
+Most updates to Blaze Map contain some bug fixes. We might have already released a fix for your problem! If possible, also check if the server is using the latest version.
 
 **Technical note:** Blaze Map follows semver, so moving to the latest release within a major version shouldn't have breaking changes. This is true for both user save files and for our addon API. When possible, _always_ try use the latest version to benefit from new features, bug fixes, and performance improvements. 
 
