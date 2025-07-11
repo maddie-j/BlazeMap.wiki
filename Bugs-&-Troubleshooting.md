@@ -10,7 +10,7 @@ Most updates to Blaze Map contain some bug fixes. We might have already released
 
 **Technical note:** Blaze Map follows semver, so moving to the latest release within a major version shouldn't have breaking changes. This is true for both user save files and for our addon API. When possible, _always_ try use the latest version to benefit from new features, bug fixes, and performance improvements. 
 
-If something does break when upgrading within a major version (the first non-zero number is the same), then that's a bug [[we need to know about|#report-a-bug]]!
+If something does break when upgrading within a major version (the first non-zero number is the same), then that's a bug [[we need to know about|Bugs-&-Troubleshooting#report-a-bug]]!
 
 
 ### 2️⃣ Check if Blaze Map addons are up to date
