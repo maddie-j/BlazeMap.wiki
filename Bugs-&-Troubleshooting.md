@@ -1,47 +1,45 @@
-Found a bug? Here's some quick steps you can try to debug the issue for yourself. Still not working? We'll tell you what info to send us so we can try fix the problem for the next release.
+Found a bug? Here's some quick steps to try to debug the issue. Still not working? Please tell us so we can fix for the next release!
 
-# Troubleshooting
+## 🎯 Troubleshooting
 
-Try these steps before raising a bug report. They should solve 90% of issues folks run into.
+Try these steps first before raising a bug report.
 
-### 1. Check if Blaze Map is up to date
+### 1️⃣ Check if Blaze Map is up to date
 
-Most updates to Blaze Map contain some bug fixes. Hopefully, your issue is something we've already fixed in a newer version!
-
-If possible, also check if the server is using the latest version of the mod.
+Most updates to Blaze Map contain some bug fixes. We might have already released a fix for your problem! If possible, also check if the server is also using the latest version.
 
 **Technical note:** Blaze Map follows semver, so moving to the latest release within a major version shouldn't have breaking changes. This is true for both user save files and for our addon API. When possible, _always_ try use the latest version to benefit from new features, bug fixes, and performance improvements. 
 
-If something does break when upgrading within a major version (the first non-zero number is the same), then that's a bug [we need to know about](/Bugs-&-Troubleshooting#report-a-bug)!
+If something does break when upgrading within a major version (the first non-zero number is the same), then that's a bug [[we need to know about|Bugs-&-Troubleshooting#report-a-bug]]!
 
 
-### 2. Check if Blaze Map addons (such as Cartography) are up to date
+### 2️⃣ Check if Blaze Map addons are up to date
 
-Just like with Blaze Map itself, mods that add additional functionality to Blaze Map, such as [Cartography](https://www.curseforge.com/minecraft/mc-mods/cartography), also update themselves to fix bugs. Make sure you're using the latest version of those as well.
+Mods that add additional functionality to Blaze Map, like [Cartography](https://www.curseforge.com/minecraft/mc-mods/cartography), also periodically release bug fixes. Make sure you're using the latest version of those as well to benefit from those fixes. If possible, also check if the server is using the latest version.
 
-If possible, also check if the server is using the latest version.
+### 3️⃣ Check if Blaze Map _and_ all its addons are present on the server
 
-### 3. Check if Blaze Map and _all_ its addons are present on the server
+If Blaze Map is on the server, but a Blaze Map addon you use, like [Cartography](https://www.curseforge.com/minecraft/mc-mods/cartography), is _not_ on the server, then that addon won't work. 
 
-If Blaze Map is on the server, but a Blaze Map addon you use, such as [Cartography](https://www.curseforge.com/minecraft/mc-mods/cartography), is _not_ on the server, then that addon won't work. Either: 
-- Make sure Blaze Map and _all_ of its addons you're using are on both the client _and_ server, or
+Either: 
+- Make sure Blaze Map and _all_ of the addons you're using are on _both_ the client and server, or
 - Remove Blaze Map and all of its addons from the server to force it to run client-side only.
 
-**Technical explanation:** The reason this is a problem is because Blaze Map will process data either only on the client or only on the server. It decides which side to work on by checking if Blaze Map exists on the server or not. 
+**Technical explanation:** The reason this is a problem is because Blaze Map will process data either only on the client side or only on the server side, not both. It decides which side to work on by checking if Blaze Map exists on the server or not. 
 
-However, this becomes a problem if you're using an addon on your client that doesn't exist on the server. Since Blaze Map only checks for its own existence, if Blaze Map is on the server but the addon is not, then Blaze Map on the client doesn't process the addon data, and the server obviously doesn't process the addon data, so you end up with nobody actually processing that data!
+However, this becomes a problem if you're using an addon on your client that doesn't exist on the server. Since Blaze Map only checks for its own existence, if Blaze Map is on the server but the addon is not, then the client doesn't process the addon data, and the server obviously doesn't process the missing addon's data, so nobody ends up actually processes the data at all!
 
-## Known issues & mod conflicts
+## ⚠️ Known issues & mod conflicts
 
 ### 🐛 Buttons are always white, regardless of if toggled on or off
 
-This is a known issue caused by a conflict between Blaze Map and FancyMenu. Unfortunately, this is not something we can fix on our end. 
+This is a known issue caused by a conflict between Blaze Map and [FancyMenu](https://www.curseforge.com/minecraft/mc-mods/fancymenu). Unfortunately, this is not something we can fix on our end. 
 
 ### 🐜 The map background isn't showing up when connecting to a server
 
-This bug usually shows up when Blaze Map is enabled on the server, but other Blaze Map addons you're using (such as Cartography) are not. Either make sure that all relevant mods are on both the client and server, or remove Blaze Map from the server to force all processing to happen on the client side. 
+This bug is usually because Blaze Map is enabled on the server, but other Blaze Map addons you're using (such as [Cartography](https://www.curseforge.com/minecraft/mc-mods/cartography)) are not. Either make sure that all relevant mods are on both the client and server, or remove Blaze Map from the server to force all processing to happen on the client side. 
 
-This is a known problem with certain versions of HardRock TFC, where the server bundle was released with Blaze Map included but not Cartography. 
+This is a known problem with certain versions of the [HardRock TFC](https://www.curseforge.com/minecraft/modpacks/terrafirmacraft-hardrock) modpack where the server bundle was released with Blaze Map included but not Cartography. 
 
 ### 🪲 The map doesn't change when moving between server instances
 
@@ -81,7 +79,7 @@ As with the above, we've been focusing development resources on our current main
 
 If you want Blaze Map to be available for Fabric/Quilt/something else, please do bug us about it [in the Discord](https://lordfokas.dev/discord)! Showing a want for it to exist will let us know it's worth prioritising.
 
-# Report a Bug
+## 📫 Report a Bug
 
 Assuming you've already tried the troubleshooting steps above, here's how to tell us about your problem.
 
@@ -91,22 +89,22 @@ Assuming you've already tried the troubleshooting steps above, here's how to tel
 
 There's also an internal bug tracker used by us devs. Unfortunately, permissions issues with the software mean we can't share that publicly, but know that we are tracking more bugs and feature requests than what you can see!
 
-## ✉️ What to send?
+### ✉️ What to send?
 
-When raising a bug report, please try to include the following info we need to help figure out what's going wrong:
+When raising a bug report, please try to include the following info we need to figure out what's going wrong:
 
-- If possible, a screenshot or screen recording of the issue.
+- If possible, a screenshot or screen recording of the issue happening.
 - What were you doing when the bug happened?
 - Are you running Minecraft locally, using LAN, or connecting to a server?
-- Show the data from the Blaze Map debugging screen:
+- Show us the data from the Blaze Map debugging screen:
   - In the world experiencing the issue, run `/blazemap debug on`
   - Screenshot the data that shows up
   - Disable the debug screen with `/blazemap debug off`
-- If you can't do the above (eg you're crashing before the world loads), send the version number of the following instead:
+- If you can't do the above (eg you're crashing before the world loads), instead send us the version numbers of the following:
   - Minecraft
   - Blaze Map
   - Any Blaze Map addons you're using (like Cartography)
 - What other mods/modpack are you running?
 - Please include the `latest.log` file, especially if an error message is given. This can be found at `<path to Minecraft folder>\logs\latest.log`
 
-All this info should give us the best chance to replicate the problem ourselves so we can fix it!
+All this info should give us the best chance to replicate the problem ourselves and fix it!
