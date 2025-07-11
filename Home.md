@@ -2,7 +2,7 @@
 
 Blaze Map is an open-source map mod for Minecraft. Using a layered approach it is possible to provide players with a lot more information, and allow them to switch bits and pieces on and off on the fly to focus on what's important. This system runs on top of an extremely powerful and versatile cartography engine, coupled with a comprehensive API that allows other mods to contribute to and manipulate the maps and associated objects.
 
-If you've run into an issue using Blaze Map, please see [Bugs & Troubleshooting](/Bugs-&-Troubleshooting) for help.
+If you've run into an issue using Blaze Map, please see [[Bugs & Troubleshooting|Bugs-&-Troubleshooting]] for help.
 
 ***
 
