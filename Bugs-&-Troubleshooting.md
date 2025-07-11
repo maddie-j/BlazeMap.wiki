@@ -1,4 +1,4 @@
-Found a bug? Here's some quick steps to try to debug the issue. Still not working? Please tell us so we can fix for the next release!
+Found a bug? Here's some quick steps to try fix the issue. Still not working? Please tell us so we can fix for the next release!
 
 ## 🎯 Troubleshooting
 
