@@ -67,6 +67,14 @@ This is a known issue with how we receive biome-related colour information from 
 
 However, at the edge of your render distance, Minecraft doesn't know what biome the next chunk is in. Because of that, Minecraft tries to blend the blocks along that edge with the "default" biome colour variant. This happens even if the next chunk is still in the same biome. Because of this, that can leave these small lines of incorrectly blended blocks at the edge of your render distance.
 
+### 🐧 I'm using Linux, and the map sometimes gets stuck when updating
+
+Based on the reports we've received, this bug seems to be linked to running Minecraft off of an NTFS drive/partition, such as one you may be sharing with a Windows install. Try moving your Minecraft install to a non-NTFS drive, such as ext4, and that should solve the issue.
+
+Generally speaking, while NTFS is _technically_ compatible with Linux, there's still a lot of issues with the integration. It is generally recommended not to run games on Linux via NTFS, at least at time of writing.
+
+If you're experiencing this problem and you're _not_ running Minecraft on Linux from an NTFS drive, please [[report the bug to us|Bugs-&-Troubleshooting#report-a-bug]]!
+
 ### ⬆️ Blaze Map isn't available for the latest version of Minecraft
 
 Yeah, we know. As most of our users come from the TerraFirmaCraft community, **we've been focusing on the Minecraft versions used by that mod: 1.18.2 and 1.20.1**. We hope to release versions of Blaze Map for newer versions of Minecraft at some point, but for the time being, we're focused on providing the best experience for the majority of our existing userbase.
